@@ -9,7 +9,7 @@
 <p align="center">
   <a href="mailto:vsaidurgapradeep2003@gmail.com">📧 Email</a> •
   <a href="https://www.linkedin.com/in/sai-durga-pradeep-veeramalla-303224241">💼 LinkedIn</a> •
-  <a href="YOUR_CREDLY_PROFILE_URL">🏅 Credly</a>
+  <a href="https://www.credly.com/users/veeramalla-sai-durga-pradeep">🏅 Credly</a>
 </p>
 
 </div>
