@@ -6,9 +6,16 @@
 
 **Building dependable test automation. Exploring how agentic AI can improve quality engineering.**
 
-[LinkedIn](https://www.linkedin.com/in/sai-durga-pradeep-veeramalla-303224241/) · [GitHub Projects](https://github.com/VSDP1357?tab=repositories) · [Email](mailto:vsaidurgapradeep2003@gmail.com)
+<p align="center">
+  <a href="mailto:vsaidurgapradeep2003@gmail.com">📧 Email</a> •
+  <a href="https://www.linkedin.com/in/sai-durga-pradeep-veeramalla-303224241">💼 LinkedIn</a> •
+  <a href="YOUR_CREDLY_PROFILE_URL">🏅 Credly</a>
+</p>
 
 </div>
+
+
+
 
 ---
 
